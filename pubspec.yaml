@@ -1,0 +1,45 @@
+name: advanced_glass_nav_bar
+description: >-
+  A widely-customizable Liquid Glass bottom navigation bar with native iOS 26
+  rendering, a faithful Flutter fallback, animated selected-trailing labels,
+  badges and full accessibility.
+version: 0.1.0
+homepage: https://github.com/dev-haraprosad/advanced_glass_nav_bar
+repository: https://github.com/dev-haraprosad/advanced_glass_nav_bar
+issue_tracker: https://github.com/dev-haraprosad/advanced_glass_nav_bar/issues
+topics:
+  - navigation
+  - bottom-navigation
+  - glassmorphism
+  - liquid-glass
+  - ui
+
+environment:
+  sdk: ^3.9.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      ios:
+        pluginClass: AdvancedGlassNavPlugin
+      android:
+        dartPluginClass: AdvancedGlassNavFallback
+      macos:
+        dartPluginClass: AdvancedGlassNavFallback
+      linux:
+        dartPluginClass: AdvancedGlassNavFallback
+      windows:
+        dartPluginClass: AdvancedGlassNavFallback
+      web:
+        pluginClass: AdvancedGlassNavFallback
+        fileName: src/platform/fallback_registrant.dart
